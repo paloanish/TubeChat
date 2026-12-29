@@ -103,6 +103,11 @@ You can download the ready-to-use application directly from the [Releases](https
 
 ---
 
+## App Interface
+![App interface](./Screenshot.png)
+
+---
+
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
