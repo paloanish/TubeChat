@@ -4,7 +4,7 @@
 ![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey.svg)
 
-A desktop app for archiving, browsing, and searching YouTube Live Stream Chats and Video Comments locally without downloading the video.
+A desktop app for archiving, browsing, and searching YouTube Live Stream Chat Replays and Video Comments locally without downloading the video.
 
 ## ✨ Features
 
@@ -84,7 +84,6 @@ python core.py
 ## 🛠️ Building a Standalone Executable
 
 ```bash
-pip install pyinstaller
 python -m PyInstaller --noconsole --onefile --name "TubeChat" --collect-data "customtkinter" gui.py
 ```
 
